@@ -79,18 +79,13 @@ This project introduces a **feedback-driven self-refining simulation agent**:
 ## 📂 Project Structure
 
 ```text
-ml4sci-agentic-lensing/
+ML4SCI/
 │
-├── agent/      # LLM-based prompt parser
-├── core/       # Pydantic models
-├── pipeline/   # Workflow + refinement logic
-├── tools/      # Simulator + evaluator
-├── data/       # Dataset generation
-├── outputs/    # Generated images
-│
-├── main.py     # Entry point
-├── requirements.txt
-└── README.md
+├── Agentic_AI.ipynb    # Main unified workflow containing all logic
+├── requirements.txt    # Project dependencies
+├── README.md           # Documentation
+└── outputs/            # Generated outputs and caching
+    └── images/         # Simulated lensing results
 ```
 
 ---
